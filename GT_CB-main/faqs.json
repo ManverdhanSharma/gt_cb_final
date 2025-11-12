@@ -1,0 +1,1459 @@
+[
+  {
+    "id": "faq1",
+    "question": "How can you help me in choosing the right destination for Abroad Education?",
+    "answer": "I match your profile, budget, and career goals with countries and programs that suit you best. I can shortlist top options and explain pros/cons — would you like a free consultation to review a tailored plan? [SHOW_BOOKING_BUTTON]",
+    "tags": ["destination","choose","profile","country"],
+    "intent": "destination_guidance"
+  },
+  {
+    "id": "faq2",
+    "question": "What are the top Study Destinations your company can help me with?",
+    "answer": "We help students with admissions to the USA, Canada, UK, Australia, Germany, and many EU nations. Each destination offers different strengths — I can suggest the best fit for your course. [SHOW_BOOKING_BUTTON]",
+    "tags": ["destinations","countries","usa","canada","uk","australia","germany"],
+    "intent": "destination_info"
+  },
+  {
+    "id": "faq3",
+    "question": "How long the entire process does takes?",
+    "answer": "Typical end-to-end timeline is 3–6 months: shortlisting & documents, applications, university decisions, and visa. Timelines vary by country and profile — a short consult will give exact dates. [SHOW_BOOKING_BUTTON]",
+    "tags": ["timeline","process","duration"],
+    "intent": "process_time"
+  },
+  {
+    "id": "faq4",
+    "question": "Is it possible to get admission without IELTS or TOEFL or DET?",
+    "answer": "Yes — many universities accept alternatives like Duolingo, PTE or may waive tests if you have English-medium education. I can find programs that fit your situation. Want me to check? [SHOW_BOOKING_BUTTON]",
+    "tags": ["ielts","toefl","det","duolingo","pte"],
+    "intent": "test_alternatives"
+  },
+  {
+    "id": "faq5",
+    "question": "What is Public and Private University? Which is better?",
+    "answer": "Public universities are government-funded and often more affordable; private universities may offer more flexibility or industry links. 'Better' depends on your program, budget, and goals — I can compare options for you. [SHOW_BOOKING_BUTTON]",
+    "tags": ["public","private","university","difference"],
+    "intent": "university_type"
+  },
+  {
+    "id": "faq6",
+    "question": "What is the minimum percentage requirement to study Abroad?",
+    "answer": "Most universities expect around 60%+ (or equivalent), though this varies by country and program. Strong test scores or work experience can sometimes compensate. I can check eligibility for your profile. [SHOW_BOOKING_BUTTON]",
+    "tags": ["percentage","eligibility","minimum"],
+    "intent": "eligibility"
+  },
+  {
+    "id": "faq7",
+    "question": "How do I decide between USA, Canada, UK and Australia?",
+    "answer": "Consider program length, cost, post-study work options, and immigration goals: USA for research variety, Canada for PR routes, UK for 1-year masters, Australia for good work rights. I can tailor a comparison for your course. [SHOW_BOOKING_BUTTON]",
+    "tags": ["usa","canada","uk","australia","compare"],
+    "intent": "country_comparison"
+  },
+  {
+    "id": "faq8",
+    "question": "If I attend the classes online, will I be eligible for Student Visa?",
+    "answer": "Generally no — student visas are for full-time on-campus programs. Hybrid rules differ by country; I can find visa-eligible options for you. [SHOW_BOOKING_BUTTON]",
+    "tags": ["online","visa","eligibility"],
+    "intent": "visa_eligibility"
+  },
+  {
+    "id": "faq9",
+    "question": "What are the intakes available?",
+    "answer": "Common intakes include Fall (Aug/Sep), Spring (Jan) and Summer (May). Some programs have multiple intakes — we can map deadlines for your target programs. [SHOW_BOOKING_BUTTON]",
+    "tags": ["intake","fall","spring","summer"],
+    "intent": "intake_info"
+  },
+  {
+    "id": "faq10",
+    "question": "Which is the best intake to go fall or spring?",
+    "answer": "Fall (Sep) generally has the widest choices and scholarships; Spring (Jan) can be quicker with fewer seats. Best intake depends on your timeline — I can recommend the ideal intake for your profile. [SHOW_BOOKING_BUTTON]",
+    "tags": ["intake","fall","spring","best"],
+    "intent": "intake_selection"
+  },
+  {
+    "id": "faq11",
+    "question": "How do I select the Universities for my Profile?",
+    "answer": "We match your academics, test scores, budget, and career goals to universities with suitable programs and acceptance chances. I can create a short, tailored shortlist — shall I prepare one? [SHOW_BOOKING_BUTTON]",
+    "tags": ["select","universities","profile","shortlist"],
+    "intent": "university_selection"
+  },
+  {
+    "id": "faq12",
+    "question": "Can I apply for multiple courses in a University?",
+    "answer": "Many universities allow multiple applications, but check their policy and fees. We can manage applications strategically to maximize chances while keeping cost-effective choices. [SHOW_BOOKING_BUTTON]",
+    "tags": ["apply","multiple","courses","university"],
+    "intent": "application_policy"
+  },
+  {
+    "id": "faq13",
+    "question": "What are the documents required to start the application process?",
+    "answer": "Common documents: transcripts, degree certificate, SOP, LORs, CV, passport copy, and proof of funds. Requirements vary by country/program — I can prepare a tailored checklist for you. [SHOW_BOOKING_BUTTON]",
+    "tags": ["documents","checklist","application"],
+    "intent": "documents"
+  },
+  {
+    "id": "faq14",
+    "question": "Is my 3 Year Bachelor Degree accepted abroad?",
+    "answer": "Acceptance of 3-year degrees depends on country and program; some countries accept them for masters, others may require a 4-year degree or a credential evaluation. Share your target country and degree for a precise check. [SHOW_BOOKING_BUTTON]",
+    "tags": ["3-year","bachelor","degree","acceptance"],
+    "intent": "degree_acceptance"
+  },
+  {
+    "id": "faq15",
+    "question": "How do I know if the University recommended is recognized?",
+    "answer": "We check official accreditation, ranking sources, and university recognition databases. Share the university name and I’ll verify its recognition and reputation for your course. [SHOW_BOOKING_BUTTON]",
+    "tags": ["recognized","accreditation","university","verify"],
+    "intent": "university_recognition"
+  },
+  {
+    "id": "faq16",
+    "question": "What are the best universities for MBA in the USA?",
+    "answer": "Top US MBAs include schools like Harvard, Stanford, Wharton, MIT Sloan, and Kellogg, among others. The 'best' depends on goals, ROI, and specialization — I can shortlist programs aligned with your profile. [SHOW_BOOKING_BUTTON]",
+    "tags": ["mba","usa","top","universities"],
+    "intent": "top_universities"
+  },
+  {
+    "id": "faq17",
+    "question": "Which universities offer a 1-year master's program?",
+    "answer": "UK and some European universities commonly offer 1-year masters; certain programs in other countries also have accelerated options. Tell me your course and I’ll list 1-year programs. [SHOW_BOOKING_BUTTON]",
+    "tags": ["1-year","masters","programs"],
+    "intent": "program_duration"
+  },
+  {
+    "id": "faq18",
+    "question": "How can I find universities that don't require GRE or GMAT?",
+    "answer": "Many universities waive GRE/GMAT for certain programs or accept work experience instead. Share your intended course and I’ll find match programs without GRE/GMAT. [SHOW_BOOKING_BUTTON]",
+    "tags": ["gre","gmat","no-gre","no-gmat"],
+    "intent": "test_requirements"
+  },
+  {
+    "id": "faq19",
+    "question": "Which countries are good for studying computer science?",
+    "answer": "USA, Canada, UK, Germany, Australia, and Netherlands are strong for computer science with solid industry ties. I can suggest programs that align with your budget and career goals. [SHOW_BOOKING_BUTTON]",
+    "tags": ["computer science","cs","countries","top"],
+    "intent": "country_for_subject"
+  },
+  {
+    "id": "faq20",
+    "question": "What are the top universities for public health programs?",
+    "answer": "Top public health schools include Johns Hopkins, Harvard, London School of Hygiene & Tropical Medicine, and others. Let me know your country preference and I’ll shortlist suitable programs. [SHOW_BOOKING_BUTTON]",
+    "tags": ["public health","top","universities"],
+    "intent": "top_universities_subject"
+  },
+  {
+    "id": "faq21",
+    "question": "How can I compare university rankings?",
+    "answer": "Compare methodologies (QS, THE, US News), consider subject rankings, employability stats, and fees. Rankings are one signal — I can compare rankings plus ROI for your field. [SHOW_BOOKING_BUTTON]",
+    "tags": ["rankings","compare","qs","the"],
+    "intent": "rankings"
+  },
+  {
+    "id": "faq22",
+    "question": "Which Rankings are most trust worthy?",
+    "answer": "QS, Times Higher Education, and US News are widely used, but each uses different metrics. Look at subject-specific rankings and employability metrics for best insights. I can help interpret them for your course. [SHOW_BOOKING_BUTTON]",
+    "tags": ["rankings","trustworthy","qs","the"],
+    "intent": "rankings_trust"
+  },
+  {
+    "id": "faq23",
+    "question": "What is the difference between a Master of Science (MS) & Master of Engineering (MEng)?",
+    "answer": "MS is often research-focused and may lead to PhD, while MEng is typically professionally oriented with coursework. The difference varies by school — I can advise which fits your career goals. [SHOW_BOOKING_BUTTON]",
+    "tags": ["ms","meng","difference","masters"],
+    "intent": "degree_difference"
+  },
+  {
+    "id": "faq24",
+    "question": "Can I transfer credits from my current university?",
+    "answer": "Some universities allow credit transfer subject to evaluation and course match. Policies vary — share your current syllabus and target program and I’ll check possibilities. [SHOW_BOOKING_BUTTON]",
+    "tags": ["transfer","credits","university"],
+    "intent": "credit_transfer"
+  },
+  {
+    "id": "faq25",
+    "question": "Which universities accept low GPA students?",
+    "answer": "Many universities consider the whole profile — work experience, test scores, SOP — and have pathways or conditional offers. I can find programs with flexible GPA requirements for you. [SHOW_BOOKING_BUTTON]",
+    "tags": ["low gpa","acceptance","flexible"],
+    "intent": "gpa_flexibility"
+  },
+  {
+    "id": "faq26",
+    "question": "What is the limitation on the Backlogs?",
+    "answer": "Backlog acceptance varies by university and program; a few backlogs may be okay if other parts of your profile are strong. Share details and I’ll evaluate your options. [SHOW_BOOKING_BUTTON]",
+    "tags": ["backlogs","limitations","academics"],
+    "intent": "backlogs"
+  },
+  {
+    "id": "faq27",
+    "question": "How do I find courses with internships or co-op options?",
+    "answer": "Look for programs labeled 'co-op' or those with strong industry ties; Canada and USA have many co-op options. Tell me your field and I’ll find programs with internships/co-op. [SHOW_BOOKING_BUTTON]",
+    "tags": ["internship","coop","courses","work"],
+    "intent": "internship_courses"
+  },
+  {
+    "id": "faq28",
+    "question": "How to check if a course is accredited?",
+    "answer": "Check the university website, national accreditation bodies, and professional councils (like ABET for engineering). I can verify accreditation for specific programs you’re considering. [SHOW_BOOKING_BUTTON]",
+    "tags": ["accredited","accreditation","course"],
+    "intent": "accreditation"
+  },
+  {
+    "id": "faq29",
+    "question": "Do universities offer conditional admission? What are the conditions?",
+    "answer": "Yes — conditional offers usually require final transcripts, English tests, or documents like financial proof. Conditions are specified in the offer; I can review and explain any offer you receive. [SHOW_BOOKING_BUTTON]",
+    "tags": ["conditional","admission","conditions"],
+    "intent": "conditional_admission"
+  },
+  {
+    "id": "faq30",
+    "question": "What is the difference between thesis and non-thesis master's programs?",
+    "answer": "Thesis programs include a research project and may lead to research careers; non-thesis are coursework-focused and may include projects or internships. Your goals determine the better option — I can advise. [SHOW_BOOKING_BUTTON]",
+    "tags": ["thesis","non-thesis","masters","difference"],
+    "intent": "program_type"
+  },
+  {
+    "id": "faq31",
+    "question": "What are STEM-designated programs?",
+    "answer": "STEM-designated programs are those in science, tech, engineering, or math and often offer extended work authorization (like OPT extension in the USA). I can identify STEM programs for your field. [SHOW_BOOKING_BUTTON]",
+    "tags": ["stem","designation","programs"],
+    "intent": "stem_programs"
+  },
+  {
+    "id": "faq32",
+    "question": "Which universities have application fee waivers?",
+    "answer": "Some universities offer fee waivers for eligible students or during special campaigns; others waive fees for applicants from partner institutions. I can check fee waiver options for your targets. [SHOW_BOOKING_BUTTON]",
+    "tags": ["fee waiver","application fee","waiver"],
+    "intent": "fee_waivers"
+  },
+  {
+    "id": "faq33",
+    "question": "Why should we pay Deposit to the Universities?",
+    "answer": "Deposit secures your seat and confirms intention to enroll; it’s often required to issue visa documents (like CAS/I-20). Deposit policies vary — I can explain amounts and refund rules for specific universities. [SHOW_BOOKING_BUTTON]",
+    "tags": ["deposit","university","seat","enroll"],
+    "intent": "deposit"
+  },
+  {
+    "id": "faq34",
+    "question": "Is the I-20 Deposit refundable?",
+    "answer": "Refund policies for deposits (including those tied to I-20) depend on university rules and timing. Often refundable under specific conditions — I can check the policy for your offer. [SHOW_BOOKING_BUTTON]",
+    "tags": ["i-20","deposit","refund"],
+    "intent": "deposit_refund"
+  },
+  {
+    "id": "faq35",
+    "question": "What are the steps involved in applying to a foreign university?",
+    "answer": "Steps: profile evaluation, shortlisting, SOP/LOR/CV prep, application submission, tracking decisions, accepting offer, paying deposit, and visa application. I can guide you through each step. [SHOW_BOOKING_BUTTON]",
+    "tags": ["steps","apply","process"],
+    "intent": "application_steps"
+  },
+  {
+    "id": "faq36",
+    "question": "When should I start applying for Fall 2026 intake?",
+    "answer": "For Fall 2026, start planning 9–12 months earlier: shortlist & prep documents 9–12 months prior and submit applications 6–9 months before intake. I can create a timeline for you. [SHOW_BOOKING_BUTTON]",
+    "tags": ["fall 2026","timeline","apply"],
+    "intent": "application_timing"
+  },
+  {
+    "id": "faq37",
+    "question": "What is the Statement of Purpose (SOP)?",
+    "answer": "SOP is a personal essay explaining your background, motivations, and fit for the program. It should be concise, focused, and show your goals — I can review or help write yours. [SHOW_BOOKING_BUTTON]",
+    "tags": ["sop","statement of purpose","essay"],
+    "intent": "sop"
+  },
+  {
+    "id": "faq38",
+    "question": "How long should my SOP be?",
+    "answer": "Usually 500–800 words (1–2 pages) depending on university guidelines. Focus on clarity and relevance rather than length. I can help craft a strong SOP for your applications. [SHOW_BOOKING_BUTTON]",
+    "tags": ["sop","length","words"],
+    "intent": "sop_length"
+  },
+  {
+    "id": "faq39",
+    "question": "What should I include in my Letter of Recommendation (LOR)?",
+    "answer": "LORs should highlight your academic/work strengths, projects, skills, and suitability for the program with specific examples. Choose recommenders who know your work well — I can suggest templates and reviewers. [SHOW_BOOKING_BUTTON]",
+    "tags": ["lor","letter of recommendation","content"],
+    "intent": "lor"
+  },
+  {
+    "id": "faq40",
+    "question": "Who can provide you with LOR?",
+    "answer": "Professors, academic supervisors, or professional managers who can speak to your skills and achievements are ideal. I can advise whom to approach and help draft request emails. [SHOW_BOOKING_BUTTON]",
+    "tags": ["lor","recommender","who"],
+    "intent": "lor_recommenders"
+  },
+  {
+    "id": "faq41",
+    "question": "Can I apply before completing my final semester?",
+    "answer": "Yes — many students apply with provisional transcripts and submit final marks later. Universities often issue conditional offers pending final results. I can prepare your conditional application strategy. [SHOW_BOOKING_BUTTON]",
+    "tags": ["final semester","apply early","conditional"],
+    "intent": "apply_before_final"
+  },
+  {
+    "id": "faq42",
+    "question": "How do I upload transcripts and mark sheets?",
+    "answer": "Universities typically accept scanned PDF copies via their application portal; originals are needed later for verification. I can guide you on scanning, naming, and uploading documents correctly. [SHOW_BOOKING_BUTTON]",
+    "tags": ["transcripts","upload","marksheets"],
+    "intent": "document_upload"
+  },
+  {
+    "id": "faq43",
+    "question": "What happens after submitting my application?",
+    "answer": "Universities review applications, may request additional documents, then send decisions (offer/ rejection). We’ll track status and help with any requests. I can monitor your apps if you want. [SHOW_BOOKING_BUTTON]",
+    "tags": ["after submission","status","application"],
+    "intent": "post_submission"
+  },
+  {
+    "id": "faq44",
+    "question": "How can I check my application status?",
+    "answer": "Use the university application portal with your application ID; universities also email updates. If you share the portal link and ID, I can help check status. [SHOW_BOOKING_BUTTON]",
+    "tags": ["application status","check","portal"],
+    "intent": "check_status"
+  },
+  {
+    "id": "faq45",
+    "question": "What is an application ID or reference number?",
+    "answer": "An application ID is a unique identifier for your application used to track status and communicate with the university. Keep it safe and use it when contacting admissions. [SHOW_BOOKING_BUTTON]",
+    "tags": ["application id","reference","id"],
+    "intent": "application_id"
+  },
+  {
+    "id": "faq46",
+    "question": "Can I change my course after applying?",
+    "answer": "Some universities allow course changes before an offer is finalized; policies vary. If you need a change, let’s review the timeline and options. [SHOW_BOOKING_BUTTON]",
+    "tags": ["change course","after apply","modify"],
+    "intent": "change_course"
+  },
+  {
+    "id": "faq47",
+    "question": "How can I track the university's decision?",
+    "answer": "Track via the application portal and email notifications. If you share your app ID, I can check and interpret the decision steps for you. [SHOW_BOOKING_BUTTON]",
+    "tags": ["track","decision","university"],
+    "intent": "track_decision"
+  },
+  {
+    "id": "faq48",
+    "question": "How to respond to an offer letter?",
+    "answer": "Respond per the offer instructions: accept or decline, pay deposit if you accept, and follow next steps for visa documents. I can review your offer and advise. [SHOW_BOOKING_BUTTON]",
+    "tags": ["offer letter","respond","acceptance"],
+    "intent": "offer_response"
+  },
+  {
+    "id": "faq49",
+    "question": "What is a conditional offer vs. unconditional offer?",
+    "answer": "A conditional offer requires pending documents or scores to be submitted later; an unconditional offer has no conditions. I can explain your offer and next steps. [SHOW_BOOKING_BUTTON]",
+    "tags": ["conditional","unconditional","offer"],
+    "intent": "offer_types"
+  },
+  {
+    "id": "faq50",
+    "question": "Can I defer my admission to the next intake?",
+    "answer": "Many universities allow deferral subject to policy and reasons; sometimes a fee applies. I can check deferral rules for your university and help request it. [SHOW_BOOKING_BUTTON]",
+    "tags": ["defer","deferral","admission"],
+    "intent": "deferral"
+  },
+  {
+    "id": "faq51",
+    "question": "How much does studying abroad cost on average?",
+    "answer": "Costs vary widely by country and course: tuition can range from modest to high and living expenses depend on city. I can estimate tuition and living costs for your target programs. [SHOW_BOOKING_BUTTON]",
+    "tags": ["cost","expense","tuition","living"],
+    "intent": "cost_estimate"
+  },
+  {
+    "id": "faq52",
+    "question": "What is the tuition fee range for MS programs in the USA?",
+    "answer": "US MS tuition varies widely: roughly USD 15,000–60,000 per year depending on the university and program. I can provide program-specific fee estimates for your profile. [SHOW_BOOKING_BUTTON]",
+    "tags": ["tuition","ms","usa","fees"],
+    "intent": "tuition_fees"
+  },
+  {
+    "id": "faq53",
+    "question": "Are installment payments allowed for tuition fees?",
+    "answer": "Many universities offer installment plans or allow split payments; policies differ by institution. I can check payment options for the universities you’re targeting. [SHOW_BOOKING_BUTTON]",
+    "tags": ["installment","tuition","payment"],
+    "intent": "payment_options"
+  },
+  {
+    "id": "faq54",
+    "question": "What are the hidden costs apart from tuition fees?",
+    "answer": "Hidden costs include health insurance, books, visa fees, travel, accommodation deposits, and living expenses. I can prepare a full budget estimate tailored to your destination. [SHOW_BOOKING_BUTTON]",
+    "tags": ["hidden costs","living","insurance"],
+    "intent": "hidden_costs"
+  },
+  {
+    "id": "faq55",
+    "question": "How can I prove financial stability for visa purposes?",
+    "answer": "You typically need bank statements, sponsor letters, or loan sanction letters showing sufficient funds. Requirements vary by country — I can detail exactly what’s needed for your visa. [SHOW_BOOKING_BUTTON]",
+    "tags": ["financial","proof","visa","bank"],
+    "intent": "financial_proof"
+  },
+  {
+    "id": "faq56",
+    "question": "What's the average living expense in the UK or Canada?",
+    "answer": "Average living costs: roughly GBP 10,000–15,000/year in many UK cities and CAD 10,000–15,000/year in Canada, though big cities like London or Toronto are higher. I can provide city-specific estimates. [SHOW_BOOKING_BUTTON]",
+    "tags": ["living expense","uk","canada","cost"],
+    "intent": "living_costs"
+  },
+  {
+    "id": "faq57",
+    "question": "Can I work part-time while studying abroad?",
+    "answer": "Yes — most countries permit part-time work for student visa holders with limits (e.g., 20 hours/week). Rules vary, and I can explain specifics for your destination. [SHOW_BOOKING_BUTTON]",
+    "tags": ["part-time","work","student visa"],
+    "intent": "work_while_studying"
+  },
+  {
+    "id": "faq58",
+    "question": "How much can I earn as a student working part-time?",
+    "answer": "Earnings depend on the country and job; part-time pay can cover some living costs but not full tuition. I can estimate potential earnings by city and job type. [SHOW_BOOKING_BUTTON]",
+    "tags": ["earn","part-time","income"],
+    "intent": "earnings"
+  },
+  {
+    "id": "faq59",
+    "question": "Do I need to show bank statements for the entire course duration?",
+    "answer": "Some countries ask for funds covering at least the first year of study and living; others want proof for the entire course. I can clarify requirements for your visa process. [SHOW_BOOKING_BUTTON]",
+    "tags": ["bank statements","funds","visa"],
+    "intent": "funds_proof"
+  },
+  {
+    "id": "faq60",
+    "question": "Can my parents or relatives sponsor my education?",
+    "answer": "Yes — parents or relatives can sponsor if they provide a formal sponsorship letter and financial documents. I can guide you on formatting and documents needed. [SHOW_BOOKING_BUTTON]",
+    "tags": ["sponsor","parents","relatives","finance"],
+    "intent": "sponsorship"
+  },
+  {
+    "id": "faq61",
+    "question": "What scholarships are available for international students?",
+    "answer": "Scholarships include merit-based, need-based, government schemes (e.g., Chevening), and university grants. I can search scholarships matching your profile and help with applications. [SHOW_BOOKING_BUTTON]",
+    "tags": ["scholarships","grants","funding"],
+    "intent": "scholarships"
+  },
+  {
+    "id": "faq62",
+    "question": "How do I apply for scholarships?",
+    "answer": "Apply via university portals or scholarship sites, prepare essays and transcripts, and meet deadlines. I can shortlist scholarships and help with applications. [SHOW_BOOKING_BUTTON]",
+    "tags": ["apply","scholarship","how to"],
+    "intent": "scholarship_application"
+  },
+  {
+    "id": "faq63",
+    "question": "What is a merit-based vs. need-based scholarship?",
+    "answer": "Merit-based awards evaluate academic or extracurricular excellence; need-based awards consider financial need. I can identify which scholarships you may qualify for. [SHOW_BOOKING_BUTTON]",
+    "tags": ["merit","need-based","scholarship"],
+    "intent": "scholarship_types"
+  },
+  {
+    "id": "faq64",
+    "question": "Are there scholarships without IELTS or GRE?",
+    "answer": "Yes — some scholarships and programs don't mandate standardized tests or accept alternatives. I can search for scholarship options that match your profile. [SHOW_BOOKING_BUTTON]",
+    "tags": ["scholarship","no ielts","no gre"],
+    "intent": "scholarship_requirements"
+  },
+  {
+    "id": "faq65",
+    "question": "What is the deadline to apply for scholarships?",
+    "answer": "Deadlines vary by scholarship and university — often 3–6 months before intake. I can track and remind you of relevant deadlines. [SHOW_BOOKING_BUTTON]",
+    "tags": ["deadlines","scholarship"],
+    "intent": "scholarship_deadlines"
+  },
+  {
+    "id": "faq66",
+    "question": "Do universities offer assistantships or fellowships?",
+    "answer": "Yes — many universities offer research or teaching assistantships and fellowships that provide stipends or fee waivers. I can find assistantship opportunities for your program. [SHOW_BOOKING_BUTTON]",
+    "tags": ["assistantship","fellowship","ta","ra"],
+    "intent": "assistantships"
+  },
+  {
+    "id": "faq67",
+    "question": "Can I apply for multiple scholarships simultaneously?",
+    "answer": "Yes — you can apply to multiple scholarships unless stated otherwise. I can help manage applications and deadlines for several scholarships. [SHOW_BOOKING_BUTTON]",
+    "tags": ["multiple","scholarships","apply"],
+    "intent": "scholarship_multiple"
+  },
+  {
+    "id": "faq68",
+    "question": "What are country-specific scholarship options like Chevening or Fulbright?",
+    "answer": "Chevening (UK) and Fulbright (USA) are prestigious government-funded scholarships with competitive selection. I can assess your eligibility and guide applications for country-specific scholarships. [SHOW_BOOKING_BUTTON]",
+    "tags": ["chevening","fulbright","country scholarships"],
+    "intent": "country_scholarships"
+  },
+  {
+    "id": "faq69",
+    "question": "Do private organizations offer funding for study abroad?",
+    "answer": "Yes — foundations, corporates, and NGOs sometimes offer scholarships or loans. I can identify private funding sources relevant to your profile. [SHOW_BOOKING_BUTTON]",
+    "tags": ["private funding","ngo","corporate","loans"],
+    "intent": "private_funding"
+  },
+  {
+    "id": "faq70",
+    "question": "How to write a strong scholarship essay?",
+    "answer": "Focus on impact, achievements, clarity of goals, and why you deserve the scholarship. Be concise and provide examples. I can review or help write scholarship essays. [SHOW_BOOKING_BUTTON]",
+    "tags": ["scholarship essay","write","tips"],
+    "intent": "scholarship_essay"
+  },
+  {
+    "id": "faq71",
+    "question": "What are the common types of student visas?",
+    "answer": "Common types: F-1 (USA), Tier 4/Student visa (UK), Study Permit (Canada), Subclass 500 (Australia), and national student visas for EU countries. I can guide application for your target country. [SHOW_BOOKING_BUTTON]",
+    "tags": ["student visa","types","usa","uk","canada"],
+    "intent": "visa_types"
+  },
+  {
+    "id": "faq72",
+    "question": "How do I apply for a student visa in the USA?",
+    "answer": "Process: receive I-20 from university, pay SEVIS fee, complete DS-160, schedule visa interview, attend consulate appointment with documents. I can guide each step and checklist. [SHOW_BOOKING_BUTTON]",
+    "tags": ["usa","visa","ds-160","sevis"],
+    "intent": "visa_process_usa"
+  },
+  {
+    "id": "faq73",
+    "question": "What documents are required for a UK student visa?",
+    "answer": "Generally: passport, CAS letter, proof of funds, TB test if required, and English language evidence. Exact documents depend on circumstances — I can list what you need. [SHOW_BOOKING_BUTTON]",
+    "tags": ["uk","visa","documents","cas"],
+    "intent": "visa_documents_uk"
+  },
+  {
+    "id": "faq74",
+    "question": "How much bank balance do I need for a Canada study visa?",
+    "answer": "You usually need proof of funds covering tuition and living costs (amount varies by program and province). For exact bank balance requirements, I can prepare the correct figure for your case. [SHOW_BOOKING_BUTTON]",
+    "tags": ["canada","bank balance","proof of funds"],
+    "intent": "visa_funds_canada"
+  },
+  {
+    "id": "faq75",
+    "question": "What is a visa interview, and how can I prepare for it?",
+    "answer": "A consulate interview assesses your purpose of study and ties to your home country. Prepare documents, rehearse answers about study plans, finances, and future goals. I can run mock interviews with you. [SHOW_BOOKING_BUTTON]",
+    "tags": ["visa interview","prepare","mock"],
+    "intent": "visa_interview"
+  },
+  {
+    "id": "faq76",
+    "question": "How long does visa processing take?",
+    "answer": "Processing time depends on the country and season — from a few days to several weeks. I can give a more accurate estimate for your country and case. [SHOW_BOOKING_BUTTON]",
+    "tags": ["visa processing","time","duration"],
+    "intent": "visa_processing_time"
+  },
+  {
+    "id": "faq77",
+    "question": "Can I apply for a visa without an offer letter?",
+    "answer": "Most student visas require an unconditional or conditional offer (and documents like CAS/I-20). Some short courses may not need a visa. Tell me your program and country and I’ll advise. [SHOW_BOOKING_BUTTON]",
+    "tags": ["visa","offer letter","apply"],
+    "intent": "visa_offer_requirement"
+  },
+  {
+    "id": "faq78",
+    "question": "What is a SEVIS fee for the USA?",
+    "answer": "SEVIS fee funds the US government’s student tracking system and is required before the visa interview for F-1/J-1 students. I can guide payment steps and timing. [SHOW_BOOKING_BUTTON]",
+    "tags": ["sevis","usa","fee"],
+    "intent": "sevis_fee"
+  },
+  {
+    "id": "faq79",
+    "question": "What is the Integrity fee for the USA?",
+    "answer": "The Integrity Fee is a charge related to the SEVP certification process for vocational students; it's separate from the SEVIS fee and applies in specific cases. I can confirm if it applies to you. [SHOW_BOOKING_BUTTON]",
+    "tags": ["integrity fee","usa","sevis"],
+    "intent": "integrity_fee"
+  },
+  {
+    "id": "faq80",
+    "question": "Do I need a visa for short-term programs?",
+    "answer": "Short-term programs may require a short-term study visa or visitor visa depending on the country and length. I can check visa rules for your specific program. [SHOW_BOOKING_BUTTON]",
+    "tags": ["short-term","program","visa"],
+    "intent": "short_term_visa"
+  },
+  {
+    "id": "faq81",
+    "question": "What are the chances of visa rejection?",
+    "answer": "Chances depend on documentation, genuine intent, and meeting visa criteria. Strong documents and correct procedures reduce risk — I can review your case to minimize rejection chances. [SHOW_BOOKING_BUTTON]",
+    "tags": ["visa rejection","chances","risk"],
+    "intent": "visa_rejection"
+  },
+  {
+    "id": "faq82",
+    "question": "What are the reasons for the Visa Rejections?",
+    "answer": "Common reasons: incomplete docs, insufficient funds, weak ties to home country, or inconsistent statements. I can help prepare a stronger application and appeal if needed. [SHOW_BOOKING_BUTTON]",
+    "tags": ["visa rejection","reasons","incomplete"],
+    "intent": "visa_rejection_reasons"
+  },
+  {
+    "id": "faq83",
+    "question": "Can I reapply for a student visa after rejection?",
+    "answer": "Yes — you can reapply after addressing the reasons for rejection and improving documentation. I can help prepare a stronger reapplication. [SHOW_BOOKING_BUTTON]",
+    "tags": ["reapply","visa","rejection"],
+    "intent": "visa_reapply"
+  },
+  {
+    "id": "faq84",
+    "question": "What is the validity period of a student visa?",
+    "answer": "Validity varies by country and program; some visas last for course duration plus a grace period. I can confirm validity for your target country and course. [SHOW_BOOKING_BUTTON]",
+    "tags": ["validity","visa","period"],
+    "intent": "visa_validity"
+  },
+  {
+    "id": "faq85",
+    "question": "Can I extend my visa during studies?",
+    "answer": "Yes — extensions depend on country rules and reasons like further study or course changes. I can guide the extension process for your destination. [SHOW_BOOKING_BUTTON]",
+    "tags": ["extend","visa","during study"],
+    "intent": "visa_extension"
+  },
+  {
+    "id": "faq86",
+    "question": "Is a dependent visa available for family members?",
+    "answer": "Many countries offer dependent visas for spouses/children of student visa holders, with varied permissions. I can check dependent eligibility and work rules. [SHOW_BOOKING_BUTTON]",
+    "tags": ["dependent visa","family","spouse"],
+    "intent": "dependent_visa"
+  },
+  {
+    "id": "faq87",
+    "question": "Can my spouse work on a dependent visa?",
+    "answer": "Work rights for dependents depend on the host country; some allow open work permits, others restrict work. I can confirm rules for your destination. [SHOW_BOOKING_BUTTON]",
+    "tags": ["spouse","work","dependent"],
+    "intent": "dependent_work"
+  },
+  {
+    "id": "faq88",
+    "question": "What is the difference between F-1, J-1, and M-1 visas?",
+    "answer": "F-1 is for academic students, J-1 for exchange visitors with cultural exchange, and M-1 for vocational students; each has different rules. I can explain which applies to your program. [SHOW_BOOKING_BUTTON]",
+    "tags": ["f1","j1","m1","usa"],
+    "intent": "visa_types_usa"
+  },
+  {
+    "id": "faq89",
+    "question": "Do I need a biometric appointment for visa processing?",
+    "answer": "Many countries require biometrics (fingerprints/photos) as part of visa processing. The consulate/visa center will inform you — I can guide scheduling and preparation. [SHOW_BOOKING_BUTTON]",
+    "tags": ["biometric","appointment","visa"],
+    "intent": "biometrics"
+  },
+  {
+    "id": "faq90",
+    "question": "How can I track my visa application status?",
+    "answer": "Use your consulate/visa application center portal or reference number to track status. Share your country and I’ll guide the exact tracking steps. [SHOW_BOOKING_BUTTON]",
+    "tags": ["track","visa status","portal"],
+    "intent": "visa_tracking"
+  },
+  {
+    "id": "faq91",
+    "question": "What should I carry to my visa interview?",
+    "answer": "Carry your passport, offer letter/CAS, financial documents, academic transcripts, and any supporting documents. I can prepare a checklist tailored to your country and case. [SHOW_BOOKING_BUTTON]",
+    "tags": ["visa interview","documents","checklist"],
+    "intent": "visa_interview_docs"
+  },
+  {
+    "id": "faq92",
+    "question": "What are the top universities in the USA for data science?",
+    "answer": "Top US data science programs include Carnegie Mellon, Stanford, MIT, and UC Berkeley, among others. I can tailor recommendations based on your profile and budget. [SHOW_BOOKING_BUTTON]",
+    "tags": ["data science","usa","top"],
+    "intent": "top_universities_subject"
+  },
+  {
+    "id": "faq93",
+    "question": "What is CPT and OPT?",
+    "answer": "CPT (Curricular Practical Training) allows work/internship during studies; OPT (Optional Practical Training) allows work after graduation in the US for eligible students. I can explain eligibility and timelines. [SHOW_BOOKING_BUTTON]",
+    "tags": ["cpt","opt","usa","work"],
+    "intent": "cpt_opt"
+  },
+  {
+    "id": "faq94",
+    "question": "Can I stay in the USA after graduation?",
+    "answer": "Yes — through OPT, and later via employer sponsorship or other visa routes. Options depend on your field and employer — I can outline pathways post-graduation. [SHOW_BOOKING_BUTTON]",
+    "tags": ["stay","usa","after graduation","opt"],
+    "intent": "post_study_usa"
+  },
+  {
+    "id": "faq95",
+    "question": "What is the SEVIS fee and when should I pay it?",
+    "answer": "Pay the SEVIS fee after receiving your I-20 and before your visa interview. It’s required for F-1/J-1 students in the US. I can guide the payment process. [SHOW_BOOKING_BUTTON]",
+    "tags": ["sevis","fee","payment"],
+    "intent": "sevis_payment"
+  },
+  {
+    "id": "faq96",
+    "question": "How do I apply for a DS-160 form?",
+    "answer": "Complete the DS-160 online for US nonimmigrant visas, save the confirmation page for your visa appointment. I can walk you through the form step-by-step. [SHOW_BOOKING_BUTTON]",
+    "tags": ["ds-160","usa","form","apply"],
+    "intent": "ds160"
+  },
+  {
+    "id": "faq97",
+    "question": "How much GRE/GMAT score is required for top US universities?",
+    "answer": "Top programs often expect competitive scores (GRE 320+/GMAT 700+), but requirements vary by program. Work experience and SOP/LORs also matter. I can assess your chances. [SHOW_BOOKING_BUTTON]",
+    "tags": ["gre","gmat","scores","top"],
+    "intent": "test_scores"
+  },
+  {
+    "id": "faq98",
+    "question": "What’s the average living cost in the USA for international students?",
+    "answer": "Average living costs range widely: USD 10,000–20,000/year depending on the city and lifestyle. I can give a city-specific estimate for your target universities. [SHOW_BOOKING_BUTTON]",
+    "tags": ["living cost","usa","estimate"],
+    "intent": "living_costs_usa"
+  },
+  {
+    "id": "faq99",
+    "question": "Which states are affordable for students in the USA?",
+    "answer": "States like Texas, Ohio, and North Carolina often offer more affordable living and tuition options compared to places like California and New York. I can recommend cost-effective cities for your field. [SHOW_BOOKING_BUTTON]",
+    "tags": ["affordable","states","usa"],
+    "intent": "affordable_locations"
+  },
+  {
+    "id": "faq100",
+    "question": "How to find on-campus jobs?",
+    "answer": "Search your university’s job portal, career services, and student job boards; early application helps. I can guide where to look and how to apply for campus roles. [SHOW_BOOKING_BUTTON]",
+    "tags": ["on-campus","jobs","find"],
+    "intent": "on_campus_jobs"
+  },
+  {
+    "id": "faq101",
+    "question": "What is a Graduate Teaching Assistant (GTA) position?",
+    "answer": "A GTA assists in teaching duties like grading, lab sessions, or tutorials and often receives a stipend or tuition waiver. I can help you find programs with GTA opportunities. [SHOW_BOOKING_BUTTON]",
+    "tags": ["gta","teaching assistant","position"],
+    "intent": "gta"
+  },
+  {
+    "id": "faq102",
+    "question": "What is the difference between RA, TA and GA?",
+    "answer": "RA (Research Assistant) focuses on research projects, TA (Teaching Assistant) helps with teaching duties, and GA (Graduate Assistant) can involve administrative roles. Compensation and duties vary. [SHOW_BOOKING_BUTTON]",
+    "tags": ["ra","ta","ga","difference"],
+    "intent": "assistant_roles"
+  },
+  {
+    "id": "faq103",
+    "question": "How do I get a study permit for Canada?",
+    "answer": "Apply for a Study Permit after receiving an acceptance letter; provide proof of funds, identity documents, and biometrics if required. I can guide you through application steps for Canada. [SHOW_BOOKING_BUTTON]",
+    "tags": ["study permit","canada","apply"],
+    "intent": "canada_study_permit"
+  },
+  {
+    "id": "faq104",
+    "question": "What are the best provinces for international students?",
+    "answer": "Ontario, British Columbia, and Quebec are popular for education and jobs; other provinces offer affordable options and pathways to PR. I can suggest provinces based on your goals. [SHOW_BOOKING_BUTTON]",
+    "tags": ["provinces","canada","best"],
+    "intent": "canada_provinces"
+  },
+  {
+    "id": "faq105",
+    "question": "Is work experience mandatory for MBA in Canada?",
+    "answer": "Many MBA programs prefer or require work experience, though some offer pre-experience options. I can shortlist MBA programs aligned with your experience level. [SHOW_BOOKING_BUTTON]",
+    "tags": ["mba","work experience","canada"],
+    "intent": "mba_experience"
+  },
+  {
+    "id": "faq106",
+    "question": "Can we still apply for Canada Visa in SDS Category?",
+    "answer": "SDS (Student Direct Stream) is available for applicants from certain countries and speeds up processing if you meet requirements. I can check your eligibility for SDS. [SHOW_BOOKING_BUTTON]",
+    "tags": ["sds","canada","visa"],
+    "intent": "sds"
+  },
+  {
+    "id": "faq107",
+    "question": "What is the difference between college and university in Canada?",
+    "answer": "Colleges (polytechnics) focus on practical training and diplomas; universities offer degree programs and research. Choose based on your career goals and course content — I can advise. [SHOW_BOOKING_BUTTON]",
+    "tags": ["college","university","difference","canada"],
+    "intent": "college_vs_university"
+  },
+  {
+    "id": "faq108",
+    "question": "How can I apply for a Post-Graduation Work Permit (PGWP)?",
+    "answer": "PGWP application is done after completing an eligible program in Canada; you’ll need transcripts and a degree/diploma. I can guide timing and documentation for PGWP. [SHOW_BOOKING_BUTTON]",
+    "tags": ["pgwp","post-graduation","permit","canada"],
+    "intent": "pgwp"
+  },
+  {
+    "id": "faq109",
+    "question": "What is the minimum IELTS requirement for Canada?",
+    "answer": "IELTS requirements vary by program; many require 6.5 overall with no band below 6.0, but it depends on the university. I can check exact requirements for your target programs. [SHOW_BOOKING_BUTTON]",
+    "tags": ["ielts","canada","minimum"],
+    "intent": "ielts_requirements"
+  },
+  {
+    "id": "faq110",
+    "question": "How long can I stay in Canada after studies?",
+    "answer": "With PGWP, you can stay 8 months to 3 years depending on program length; this supports work and PR pathways. I can explain options based on your course. [SHOW_BOOKING_BUTTON]",
+    "tags": ["stay","canada","after studies","pgwp"],
+    "intent": "post_study_canada"
+  },
+  {
+    "id": "faq111",
+    "question": "What are the best PR (Permanent Residency) pathways after study?",
+    "answer": "Popular pathways: Canadian Experience Class, Provincial Nominee Programs, and some employer-driven routes. I can analyze which PR path fits your profile. [SHOW_BOOKING_BUTTON]",
+    "tags": ["pr","permanent residency","canada"],
+    "intent": "pr_pathways"
+  },
+  {
+    "id": "faq112",
+    "question": "Can I bring my spouse to Canada while studying?",
+    "answer": "Yes — spouses can apply for dependent visas and may be eligible to work; rules vary by program and visa type. I can guide dependent visa procedures. [SHOW_BOOKING_BUTTON]",
+    "tags": ["spouse","dependent","canada"],
+    "intent": "dependent_canada"
+  },
+  {
+    "id": "faq113",
+    "question": "How do I apply for a UK Student Visa (Tier 4)?",
+    "answer": "You apply online with your CAS, proof of funds, and documents; biometric appointment and TB test may be required. I can walk you through the UK visa steps. [SHOW_BOOKING_BUTTON]",
+    "tags": ["uk","student visa","tier 4","apply"],
+    "intent": "uk_visa_apply"
+  },
+  {
+    "id": "faq114",
+    "question": "What is CAS?",
+    "answer": "CAS (Confirmation of Acceptance for Studies) is a reference number assigned by UK universities needed for the visa application. I can explain how to get and use your CAS. [SHOW_BOOKING_BUTTON]",
+    "tags": ["cas","uk","confirmation"],
+    "intent": "cas"
+  },
+  {
+    "id": "faq115",
+    "question": "Can I work in the UK during my studies?",
+    "answer": "Generally students can work part-time (up to 20 hours/week during term) and full-time during vacations, depending on visa conditions. I can confirm work rules for your program. [SHOW_BOOKING_BUTTON]",
+    "tags": ["work","uk","part-time"],
+    "intent": "work_uk"
+  },
+  {
+    "id": "faq116",
+    "question": "What is the Graduate Route visa?",
+    "answer": "The Graduate Route lets international students stay in the UK for 2 years (or 3 for PhD) after graduation to seek work. I can guide eligibility and application steps. [SHOW_BOOKING_BUTTON]",
+    "tags": ["graduate route","uk","psw"],
+    "intent": "graduate_route"
+  },
+  {
+    "id": "faq117",
+    "question": "How long does it take to process a UK student visa?",
+    "answer": "Processing usually takes 3 weeks after biometrics, but times vary by country and season. I can check current estimates for your consulate. [SHOW_BOOKING_BUTTON]",
+    "tags": ["uk","visa processing","time"],
+    "intent": "uk_visa_time"
+  },
+  {
+    "id": "faq118",
+    "question": "What are the living costs in London vs other UK cities?",
+    "answer": "London is significantly more expensive than other UK cities. Expect higher rent and living costs in London; I can provide city-specific budgets. [SHOW_BOOKING_BUTTON]",
+    "tags": ["living cost","london","uk"],
+    "intent": "living_costs_uk"
+  },
+  {
+    "id": "faq119",
+    "question": "Which universities in the UK have low tuition fees?",
+    "answer": "Tuition varies; some public universities and certain programs offer relatively lower fees. Tell me your course and I’ll find cost-effective UK options. [SHOW_BOOKING_BUTTON]",
+    "tags": ["low tuition","uk","affordable"],
+    "intent": "affordable_universities_uk"
+  },
+  {
+    "id": "faq120",
+    "question": "What are the English proficiency requirements for UK universities?",
+    "answer": "Requirements vary: many ask IELTS (6.0–7.0) or equivalent; some accept Duolingo or PTE. I can check requirements for specific programs. [SHOW_BOOKING_BUTTON]",
+    "tags": ["english","ielts","uk","requirements"],
+    "intent": "english_requirements_uk"
+  },
+  {
+    "id": "faq121",
+    "question": "Is IELTS mandatory for UK student visa?",
+    "answer": "IELTS or equivalent proof may be required for university admission; visa rules expect proof of English knowledge via CAS. I can advise whether IELTS is necessary for your case. [SHOW_BOOKING_BUTTON]",
+    "tags": ["ielts","uk","visa"],
+    "intent": "ielts_uk"
+  },
+  {
+    "id": "faq122",
+    "question": "How can I stay in the UK after completing my course?",
+    "answer": "You can apply for the Graduate Route or other work visas if eligible. I can outline the best pathways to stay and work after graduation. [SHOW_BOOKING_BUTTON]",
+    "tags": ["stay","uk","after study","graduate route"],
+    "intent": "post_study_uk"
+  },
+  {
+    "id": "faq123",
+    "question": "How can I apply for an Australian student visa?",
+    "answer": "Apply online with your COE (Confirmation of Enrollment), proof of funds, health insurance, and meet GTE requirements. I can guide the Australian visa application step-by-step. [SHOW_BOOKING_BUTTON]",
+    "tags": ["australia","visa","apply","coe"],
+    "intent": "australia_visa"
+  },
+  {
+    "id": "faq124",
+    "question": "What is the Genuine Temporary Entrant (GTE) requirement?",
+    "answer": "GTE assesses whether your primary purpose is genuine study in Australia; you must provide honest reasons and documentation. I can help craft a strong GTE statement. [SHOW_BOOKING_BUTTON]",
+    "tags": ["gte","australia","genuine temporary entrant"],
+    "intent": "gte"
+  },
+  {
+    "id": "faq125",
+    "question": "What are the best Australian universities for engineering?",
+    "answer": "Top Australian engineering schools include University of Melbourne, University of New South Wales, and Monash University. I can recommend programs based on specialization and budget. [SHOW_BOOKING_BUTTON]",
+    "tags": ["australia","engineering","top"],
+    "intent": "top_universities_subject"
+  },
+  {
+    "id": "faq126",
+    "question": "What are Group 8 Universities?",
+    "answer": "Group of Eight (Go8) are Australia’s leading research universities known for high-quality research and rankings. I can explain which Go8 schools suit your field. [SHOW_BOOKING_BUTTON]",
+    "tags": ["group of eight","go8","australia"],
+    "intent": "group8"
+  },
+  {
+    "id": "faq127",
+    "question": "How much bank balance is required for an Australian visa?",
+    "answer": "Fund requirements depend on program length and living costs; you’ll need to demonstrate sufficient funds or sponsor support. I can check the exact figure for your situation. [SHOW_BOOKING_BUTTON]",
+    "tags": ["bank balance","australia","visa"],
+    "intent": "funds_australia"
+  },
+  {
+    "id": "faq128",
+    "question": "Can I work while studying in Australia?",
+    "answer": "Student visas allow limited work hours (usually 40 per fortnight during term), with variations by visa conditions. I can explain work rules and opportunities. [SHOW_BOOKING_BUTTON]",
+    "tags": ["work","australia","student visa"],
+    "intent": "work_australia"
+  },
+  {
+    "id": "faq129",
+    "question": "What is the PSW (Post Study Work) visa?",
+    "answer": "Post-study work visas (or similar) let graduates stay to work temporarily after completing studies — names and rules differ by country (e.g., Australia Temporary Graduate visa). I can detail options for you. [SHOW_BOOKING_BUTTON]",
+    "tags": ["psw","post study work","visa"],
+    "intent": "psw"
+  },
+  {
+    "id": "faq130",
+    "question": "How long can I stay after completing studies in Australia?",
+    "answer": "Post-study stay depends on visa type and qualification; Temporary Graduate visas allow 2–4 years typically. I can confirm eligibility and duration based on your program. [SHOW_BOOKING_BUTTON]",
+    "tags": ["stay","australia","post study"],
+    "intent": "post_study_australia"
+  },
+  {
+    "id": "faq131",
+    "question": "Is IELTS mandatory for Australia or New Zealand?",
+    "answer": "IELTS or equivalent is commonly required, though some programs accept alternatives or waivers. I can find programs accepting your current language credentials. [SHOW_BOOKING_BUTTON]",
+    "tags": ["ielts","australia","new zealand"],
+    "intent": "ielts_australia_nz"
+  },
+  {
+    "id": "faq132",
+    "question": "How safe is Australia for international students?",
+    "answer": "Australia is generally safe with student support services, though safety varies by city. I can share safety tips and resources for your chosen city. [SHOW_BOOKING_BUTTON]",
+    "tags": ["safety","australia","students"],
+    "intent": "safety"
+  },
+  {
+    "id": "faq133",
+    "question": "Is tuition-free education available in Germany?",
+    "answer": "Many public universities in Germany have low or no tuition fees for international students, though some programs or states may charge fees. I can find tuition-free or low-fee programs for you. [SHOW_BOOKING_BUTTON]",
+    "tags": ["tuition-free","germany","fees"],
+    "intent": "tuition_free_germany"
+  },
+  {
+    "id": "faq134",
+    "question": "What is a blocked account in Germany?",
+    "answer": "A blocked account (Sperrkonto) proves you have funds for living expenses in Germany; you deposit a set amount and withdraw monthly. I can explain setup and required amounts. [SHOW_BOOKING_BUTTON]",
+    "tags": ["blocked account","germany","funds"],
+    "intent": "blocked_account"
+  },
+  {
+    "id": "faq135",
+    "question": "What level of German proficiency is required?",
+    "answer": "Requirement depends on program: many English-taught masters need little German, while programs in German require B1/B2 or higher. I can check language needs for target courses. [SHOW_BOOKING_BUTTON]",
+    "tags": ["german","proficiency","level"],
+    "intent": "german_proficiency"
+  },
+  {
+    "id": "faq136",
+    "question": "Are English-taught programs available in Germany?",
+    "answer": "Yes — many masters programs are taught in English, especially in STEM and business fields. I can list English-taught programs matching your interests. [SHOW_BOOKING_BUTTON]",
+    "tags": ["english-taught","germany","programs"],
+    "intent": "english_programs_germany"
+  },
+  {
+    "id": "faq137",
+    "question": "How to apply for a student visa in France?",
+    "answer": "Apply via the French visa portal with acceptance letter, proof of funds, and supporting documents; a campus France process may be required. I can guide you through French visa steps. [SHOW_BOOKING_BUTTON]",
+    "tags": ["france","visa","apply"],
+    "intent": "france_visa"
+  },
+  {
+    "id": "faq138",
+    "question": "What are top universities in the Netherlands for master's programs?",
+    "answer": "Top Dutch universities include TU Delft, University of Amsterdam, and Erasmus University; many offer English-taught masters. I can shortlist Netherlands programs for your field. [SHOW_BOOKING_BUTTON]",
+    "tags": ["netherlands","top","universities"],
+    "intent": "top_universities_netherlands"
+  },
+  {
+    "id": "faq139",
+    "question": "How much is the living cost in Germany?",
+    "answer": "Average living costs in Germany are around EUR 800–1,200/month depending on city and lifestyle. I can provide city-specific budgets and tips to reduce costs. [SHOW_BOOKING_BUTTON]",
+    "tags": ["living cost","germany","expenses"],
+    "intent": "living_costs_germany"
+  },
+  {
+    "id": "faq140",
+    "question": "Are part-time jobs easy to find in Europe?",
+    "answer": "Part-time jobs are available, especially in larger cities and university towns, but competition and language can be factors. I can suggest job search strategies for your destination. [SHOW_BOOKING_BUTTON]",
+    "tags": ["part-time","jobs","europe"],
+    "intent": "part_time_europe"
+  },
+  {
+    "id": "faq141",
+    "question": "Can I stay in Germany after graduation?",
+    "answer": "Yes — Germany offers job-seeker visas and residence permits for graduates to find work, especially in STEM fields. I can explain post-study options and requirements. [SHOW_BOOKING_BUTTON]",
+    "tags": ["stay","germany","after graduation"],
+    "intent": "post_study_germany"
+  },
+  {
+    "id": "faq142",
+    "question": "Are there scholarships for studying in Europe?",
+    "answer": "Yes — EU and national scholarships, university grants, and programs like Erasmus Mundus exist. I can help find European scholarships matching your profile. [SHOW_BOOKING_BUTTON]",
+    "tags": ["scholarships","europe","funding"],
+    "intent": "europe_scholarships"
+  },
+  {
+    "id": "faq143",
+    "question": "What should I pack before traveling abroad?",
+    "answer": "Pack essentials: passport, documents, medicines, adapters, seasonal clothing, and basic toiletries. I can send a tailored pre-departure packing checklist. [SHOW_BOOKING_BUTTON]",
+    "tags": ["packing","travel","pre-departure"],
+    "intent": "packing"
+  },
+  {
+    "id": "faq144",
+    "question": "Do I need medical insurance to study abroad?",
+    "answer": "Most countries require health insurance for international students. Universities often offer or require specific plans — I can advise on the right coverage. [SHOW_BOOKING_BUTTON]",
+    "tags": ["medical insurance","health","insurance"],
+    "intent": "medical_insurance"
+  },
+  {
+    "id": "faq145",
+    "question": "What is a pre-departure briefing?",
+    "answer": "A pre-departure briefing covers travel tips, culture, banking, and settling in; it helps you prepare for arrival. We offer briefings to help you transition smoothly. [SHOW_BOOKING_BUTTON]",
+    "tags": ["pre-departure","briefing","orientation"],
+    "intent": "pre_departure"
+  },
+  {
+    "id": "faq146",
+    "question": "How can I find student accommodation abroad?",
+    "answer": "Options: university halls, private student housing, and shared rentals. I can shortlist accommodation options near campus and advise on booking. [SHOW_BOOKING_BUTTON]",
+    "tags": ["accommodation","housing","student"],
+    "intent": "accommodation"
+  },
+  {
+    "id": "faq147",
+    "question": "Can I open a bank account before arriving?",
+    "answer": "Some banks allow online account opening; others require in-person verification. I can guide pre-arrival banking options for your destination. [SHOW_BOOKING_BUTTON]",
+    "tags": ["bank account","pre-arrival","banking"],
+    "intent": "bank_account"
+  },
+  {
+    "id": "faq148",
+    "question": "How do I get a SIM card after reaching?",
+    "answer": "Buy a local SIM at the airport, store, or online with ID; some providers offer student packages. I can suggest affordable plans by country. [SHOW_BOOKING_BUTTON]",
+    "tags": ["sim","mobile","phone","arrival"],
+    "intent": "sim_card"
+  },
+  {
+    "id": "faq149",
+    "question": "What are the important documents to carry during travel?",
+    "answer": "Carry passport, visa, offer letter, financial docs, insurance, and essential contact info. Keep digital copies too. I can provide a printable document checklist. [SHOW_BOOKING_BUTTON]",
+    "tags": ["documents","travel","checklist"],
+    "intent": "travel_documents"
+  },
+  {
+    "id": "faq150",
+    "question": "What should I do immediately after landing?",
+    "answer": "Complete immigration, get local SIM, arrange temporary accommodation, and attend university orientation. I can give a city-specific arrival checklist. [SHOW_BOOKING_BUTTON]",
+    "tags": ["arrival","landing","first steps"],
+    "intent": "arrival_steps"
+  },
+  {
+    "id": "faq151",
+    "question": "How do I register with my university upon arrival?",
+    "answer": "Follow university instructions for registration: attend orientation, submit documents, and get student ID. I can guide registration steps for your university. [SHOW_BOOKING_BUTTON]",
+    "tags": ["register","university","arrival"],
+    "intent": "university_registration"
+  },
+  {
+    "id": "faq152",
+    "question": "What are my job options after graduation?",
+    "answer": "Options include industry roles, research, internships, or entrepreneurship. Opportunities depend on your field and location — I can map job prospects for your program. [SHOW_BOOKING_BUTTON]",
+    "tags": ["jobs","after graduation","careers"],
+    "intent": "job_options"
+  },
+  {
+    "id": "faq153",
+    "question": "Can I apply for PR after my studies?",
+    "answer": "Many countries offer PR paths after study (e.g., Canada’s PR programs). I can analyze your PR eligibility and recommend steps. [SHOW_BOOKING_BUTTON]",
+    "tags": ["pr","after study","permanent residency"],
+    "intent": "pr_after_study"
+  },
+  {
+    "id": "faq154",
+    "question": "How long can I stay back after finishing my degree?",
+    "answer": "Post-study stay varies by country (e.g., OPT in US, PGWP in Canada, Graduate Route in UK). I can confirm durations for your destination. [SHOW_BOOKING_BUTTON]",
+    "tags": ["stay back","after degree","post study"],
+    "intent": "stay_after_degree"
+  },
+  {
+    "id": "faq155",
+    "question": "What are OPT, PSW, and PGWP programs?",
+    "answer": "These are post-study work programs: OPT (US), PSW/Graduate Route (UK), PGWP (Canada), allowing graduates to work temporarily. I can explain eligibility and durations. [SHOW_BOOKING_BUTTON]",
+    "tags": ["opt","psw","pgwp","post study"],
+    "intent": "post_study_programs"
+  },
+  {
+    "id": "faq156",
+    "question": "How can I find internships during my studies?",
+    "answer": "Use university career services, job portals, LinkedIn, and networking; apply early and tailor your CV. I can help find internships and prepare applications. [SHOW_BOOKING_BUTTON]",
+    "tags": ["internships","during study","find"],
+    "intent": "find_internships"
+  },
+  {
+    "id": "faq157",
+    "question": "Are career services available for international students?",
+    "answer": "Yes — most universities provide career counseling, job fairs, and placement support. I can connect you with programs offering strong career services. [SHOW_BOOKING_BUTTON]",
+    "tags": ["career services","university","support"],
+    "intent": "career_services"
+  },
+  {
+    "id": "faq158",
+    "question": "Can I switch to a work visa after studies?",
+    "answer": "Yes — many graduates transition to work visas if they secure employment; pathways vary by country. I can guide visa transition options based on your job prospects. [SHOW_BOOKING_BUTTON]",
+    "tags": ["work visa","after study","switch"],
+    "intent": "work_visa_transition"
+  },
+  {
+    "id": "faq159",
+    "question": "What industries hire international graduates?",
+    "answer": "Tech, finance, healthcare, engineering, and consulting commonly hire international graduates. I can map industry demand by country and your skillset. [SHOW_BOOKING_BUTTON]",
+    "tags": ["industries","hire","graduates"],
+    "intent": "industry_opportunities"
+  },
+  {
+    "id": "faq160",
+    "question": "Can I start my own business after studying abroad?",
+    "answer": "Some countries allow entrepreneurship on certain visas or after transitioning to a business visa/PR. I can explore entrepreneurial pathways for your destination. [SHOW_BOOKING_BUTTON]",
+    "tags": ["start business","entrepreneurship","after study"],
+    "intent": "entrepreneurship"
+  },
+  {
+    "id": "faq161",
+    "question": "Do international students get job placement assistance?",
+    "answer": "Many universities offer placement help, internships, and employer connections. I can identify programs with strong placement records in your field. [SHOW_BOOKING_BUTTON]",
+    "tags": ["job placement","assistance","university"],
+    "intent": "placement_assistance"
+  },
+  {
+    "id": "faq162",
+    "question": "Do you provide free profile evaluation?",
+    "answer": "Yes — we offer a free 15-minute profile evaluation to suggest best-fit countries and programs. Would you like to schedule a free profile review? [SHOW_BOOKING_BUTTON]",
+    "tags": ["profile evaluation","free","consultation"],
+    "intent": "free_evaluation"
+  },
+  {
+    "id": "faq163",
+    "question": "How do you assess which country or university suits my profile?",
+    "answer": "We evaluate academics, test scores, budget, work experience, and career goals, then match programs by ROI and visa pathways. I can run a free assessment for your profile. [SHOW_BOOKING_BUTTON]",
+    "tags": ["assess","profile","match"],
+    "intent": "profile_assessment"
+  },
+  {
+    "id": "faq164",
+    "question": "Can I book a one-on-one counselling session?",
+    "answer": "Yes — you can book a 1-on-1 counseling session for personalized guidance. Would you like me to schedule a free slot with our counselor? [SHOW_BOOKING_BUTTON]",
+    "tags": ["book","counseling","one-on-one"],
+    "intent": "book_consultation"
+  },
+  {
+    "id": "faq165",
+    "question": "How do I know if my academic background matches the course requirements?",
+    "answer": "Share your transcripts and test scores and we’ll evaluate course prerequisites and chances of admission. I can do a profile match now. [SHOW_BOOKING_BUTTON]",
+    "tags": ["academic background","requirements","match"],
+    "intent": "course_eligibility"
+  },
+  {
+    "id": "faq166",
+    "question": "Do you help students who have academic gaps or backlogs?",
+    "answer": "Yes — we advise on explaining gaps, strengthening SOPs, and finding suitable programs that consider overall profile. I can review your case and suggest options. [SHOW_BOOKING_BUTTON]",
+    "tags": ["gaps","backlogs","help"],
+    "intent": "gaps_backlogs_help"
+  },
+  {
+    "id": "faq167",
+    "question": "Can you help me shortlist universities based on my budget and grades?",
+    "answer": "Absolutely — we create a shortlist balancing affordability and admission chances. Share your budget and grades and I’ll prepare recommendations. [SHOW_BOOKING_BUTTON]",
+    "tags": ["shortlist","budget","grades"],
+    "intent": "shortlist_budget"
+  },
+  {
+    "id": "faq168",
+    "question": "What is included in your counselling package?",
+    "answer": "Packages can include profile evaluation, university shortlisting, SOP/LOR support, application management, and visa guidance. I can share package details and pricing on a quick call. [SHOW_BOOKING_BUTTON]",
+    "tags": ["package","counselling","include"],
+    "intent": "services"
+  },
+  {
+    "id": "faq169",
+    "question": "Do you provide guidance for career paths after graduation?",
+    "answer": "Yes — we offer career counseling, industry insights, and job search strategies to help you after graduation. Book a session to discuss career planning. [SHOW_BOOKING_BUTTON]",
+    "tags": ["career","after graduation","guidance"],
+    "intent": "career_guidance"
+  },
+  {
+    "id": "faq170",
+    "question": "Can you help me choose between two admission offers?",
+    "answer": "Yes — we can compare offers by ROI, course content, scholarships, location, and career outcomes to help you decide. Share the offers and I’ll analyze them with you. [SHOW_BOOKING_BUTTON]",
+    "tags": ["choose","offers","compare"],
+    "intent": "offer_comparison"
+  },
+  {
+    "id": "faq171",
+    "question": "How long does a counselling session usually take?",
+    "answer": "Typically 30–60 minutes depending on depth. We also offer short 15-minute profile reviews. Would you like to book a session? [SHOW_BOOKING_BUTTON]",
+    "tags": ["counselling","duration","session"],
+    "intent": "session_duration"
+  },
+  {
+    "id": "faq172",
+    "question": "Do you help with education loans?",
+    "answer": "Yes — we provide guidance on education loan options and documentation and can connect you with partner banks/NBFCs. I can explain steps to apply for a loan. [SHOW_BOOKING_BUTTON]",
+    "tags": ["education loan","loans","finance"],
+    "intent": "education_loans"
+  },
+  {
+    "id": "faq173",
+    "question": "Which banks or NBFCs do you work with for education loans?",
+    "answer": "We work with multiple partner banks and NBFCs offering competitive education loan solutions; details depend on your profile and collateral. I can share partners and options. [SHOW_BOOKING_BUTTON]",
+    "tags": ["banks","nbfc","partners","loans"],
+    "intent": "loan_partners"
+  },
+  {
+    "id": "faq174",
+    "question": "Do you help prepare financial documents for visa purposes?",
+    "answer": "Yes — we guide preparing bank statements, sponsor letters, and loan documents to meet visa requirements. I can review your documents for visa compliance. [SHOW_BOOKING_BUTTON]",
+    "tags": ["financial documents","visa","prepare"],
+    "intent": "financial_docs"
+  },
+  {
+    "id": "faq175",
+    "question": "Can you guide me on showing proof of funds or sponsor documents?",
+    "answer": "Certainly — we provide templates and checklists for sponsor letters and bank proofs to satisfy visa authorities. Share your situation and I’ll guide next steps. [SHOW_BOOKING_BUTTON]",
+    "tags": ["proof of funds","sponsor","documents"],
+    "intent": "proof_of_funds_guidance"
+  },
+  {
+    "id": "faq176",
+    "question": "Do you assist with forex or currency exchange?",
+    "answer": "We can advise on cost-effective forex options and trusted providers, though we don’t handle transactions directly. I can recommend reliable exchange services. [SHOW_BOOKING_BUTTON]",
+    "tags": ["forex","currency","exchange"],
+    "intent": "forex_assistance"
+  },
+  {
+    "id": "faq177",
+    "question": "Do you help open an international bank account?",
+    "answer": "We guide you on bank account options and required documents; some banks allow pre-arrival account opening. I can suggest suitable banking options for your country. [SHOW_BOOKING_BUTTON]",
+    "tags": ["bank account","international","open"],
+    "intent": "bank_account_help"
+  },
+  {
+    "id": "faq178",
+    "question": "Can I get guidance for blocked account setup for Germany?",
+    "answer": "Yes — we explain amounts, process, and document requirements to set up a Sperrkonto for Germany. I can guide you step-by-step. [SHOW_BOOKING_BUTTON]",
+    "tags": ["blocked account","germany","setup"],
+    "intent": "blocked_account_guidance"
+  },
+  {
+    "id": "faq179",
+    "question": "Do you help estimate the total cost of studying abroad?",
+    "answer": "Yes — we create a tailored cost estimate including tuition, living, travel, and incidental expenses for your chosen destination. Want an estimate for your profile? [SHOW_BOOKING_BUTTON]",
+    "tags": ["estimate","total cost","study abroad"],
+    "intent": "cost_estimate_detail"
+  },
+  {
+    "id": "faq180",
+    "question": "Do you help students find accommodation abroad?",
+    "answer": "Yes — we assist in shortlisting university housing, private student housing, and shared rentals, and can help with bookings. I can find options near your campus. [SHOW_BOOKING_BUTTON]",
+    "tags": ["accommodation","find","help"],
+    "intent": "accommodation_help"
+  },
+  {
+    "id": "faq181",
+    "question": "Can you help me book temporary housing for initial weeks?",
+    "answer": "Yes — we can suggest and assist with temporary housing for arrival weeks until you find permanent accommodation. Share arrival details and I’ll help book. [SHOW_BOOKING_BUTTON]",
+    "tags": ["temporary housing","arrival","book"],
+    "intent": "temporary_housing"
+  },
+  {
+    "id": "faq182",
+    "question": "Do you have tie-ups with student housing providers?",
+    "answer": "We have partnerships and can recommend trusted housing providers and discounts where available. I can share partner options for your destination. [SHOW_BOOKING_BUTTON]",
+    "tags": ["tie-ups","housing","partners"],
+    "intent": "housing_partnerships"
+  },
+  {
+    "id": "faq183",
+    "question": "Do you provide airport pickup or arrival assistance?",
+    "answer": "We offer arrival assistance options including airport pickup and orientation services for some locations. I can arrange or advise on arrival support. [SHOW_BOOKING_BUTTON]",
+    "tags": ["airport pickup","arrival assistance","orientation"],
+    "intent": "arrival_assistance"
+  },
+  {
+    "id": "faq184",
+    "question": "Do you organize pre-departure briefings or orientation sessions?",
+    "answer": "Yes — we run pre-departure briefings covering travel, culture, banking, and settling in. Book a briefing to be fully prepared for departure. [SHOW_BOOKING_BUTTON]",
+    "tags": ["pre-departure","briefing","orientation"],
+    "intent": "pre_departure_sessions"
+  },
+  {
+    "id": "faq185",
+    "question": "Do you help with travel insurance?",
+    "answer": "We advise on suitable travel and health insurance plans required by universities and visa authorities. I can recommend coverage options for your destination. [SHOW_BOOKING_BUTTON]",
+    "tags": ["travel insurance","health insurance","visa"],
+    "intent": "insurance"
+  },
+  {
+    "id": "faq186",
+    "question": "Can you help me find roommates or other Indian students abroad?",
+    "answer": "We can suggest student communities and platforms to connect with fellow students and help find roommates. Tell me your destination and I’ll share options. [SHOW_BOOKING_BUTTON]",
+    "tags": ["roommates","students","community"],
+    "intent": "roommates_help"
+  },
+  {
+    "id": "faq187",
+    "question": "Do you assist with foreign SIM cards or banking setup?",
+    "answer": "Yes — we advise on SIM providers and bank account setup steps to make your arrival smoother. I can provide country-specific instructions. [SHOW_BOOKING_BUTTON]",
+    "tags": ["sim","banking","setup"],
+    "intent": "arrival_services"
+  },
+  {
+    "id": "faq188",
+    "question": "Do you offer IELTS, TOEFL, or GRE coaching?",
+    "answer": "We offer or partner with coaching providers for IELTS, TOEFL, GRE, and other tests, including mock tests and materials. I can share course details and fees. [SHOW_BOOKING_BUTTON]",
+    "tags": ["ielts","toefl","gre","coaching"],
+    "intent": "test_prep"
+  },
+  {
+    "id": "faq189",
+    "question": "Are test prep classes online or in-person?",
+    "answer": "We offer both online and in-person options depending on location and demand. I can provide schedules and demo options. [SHOW_BOOKING_BUTTON]",
+    "tags": ["test prep","online","in-person"],
+    "intent": "test_prep_mode"
+  },
+  {
+    "id": "faq190",
+    "question": "What is the duration and fee for your test prep courses?",
+    "answer": "Duration and fees vary by course and level; we provide detailed brochures and demo classes. Would you like course details and pricing? [SHOW_BOOKING_BUTTON]",
+    "tags": ["duration","fee","test prep"],
+    "intent": "test_prep_cost"
+  },
+  {
+    "id": "faq191",
+    "question": "Do you provide study materials or mock tests?",
+    "answer": "Yes — we provide study materials, practice tests, and mock exams as part of our prep programs. I can arrange a demo or sample materials. [SHOW_BOOKING_BUTTON]",
+    "tags": ["study materials","mock tests","practice"],
+    "intent": "test_prep_materials"
+  },
+  {
+    "id": "faq192",
+    "question": "Can I take a demo class before enrolling in coaching?",
+    "answer": "Yes — we offer demo sessions so you can evaluate our teaching style before enrolling. Would you like a demo? [SHOW_BOOKING_BUTTON]",
+    "tags": ["demo class","coaching","try"],
+    "intent": "demo_class"
+  },
+  {
+    "id": "faq193",
+    "question": "Do you help with Duolingo or PTE preparation?",
+    "answer": "Yes — we assist with Duolingo and PTE prep including practice tests and strategy sessions. I can share prep plans and schedules. [SHOW_BOOKING_BUTTON]",
+    "tags": ["duolingo","pte","prep"],
+    "intent": "alternative_tests"
+  },
+  {
+    "id": "faq194",
+    "question": "What are your service charges?",
+    "answer": "Charges depend on the package and level of support; we offer free profile evaluation and transparent pricing for packages. I can share fee details for the services you need. [SHOW_BOOKING_BUTTON]",
+    "tags": ["service charges","fees","pricing"],
+    "intent": "pricing"
+  },
+  {
+    "id": "faq195",
+    "question": "Do you have any free or paid packages?",
+    "answer": "We offer both free services (profile evaluation) and paid packages covering end-to-end support. I can recommend a package based on how much help you need. [SHOW_BOOKING_BUTTON]",
+    "tags": ["packages","free","paid"],
+    "intent": "packages"
+  },
+  {
+    "id": "faq196",
+    "question": "Is there a refund policy if I don't get admission?",
+    "answer": "Refund policies vary by package; some services offer partial refunds or credit depending on terms. I can share our refund policy and terms for relevant packages. [SHOW_BOOKING_BUTTON]",
+    "tags": ["refund policy","admission","guarantee"],
+    "intent": "refund_policy"
+  },
+  {
+    "id": "faq197",
+    "question": "What does your full-service package include?",
+    "answer": "Full-service typically includes profile evaluation, shortlisting, SOP/LOR support, application submissions, visa assistance, and post-arrival support. I can share the exact inclusions and pricing. [SHOW_BOOKING_BUTTON]",
+    "tags": ["full service","package","include"],
+    "intent": "full_package"
+  },
+  {
+    "id": "faq198",
+    "question": "Can I take only visa or SOP services separately?",
+    "answer": "Yes — we offer modular services like SOP, LOR, or visa assistance separately. Let me know which service you need and I’ll share details. [SHOW_BOOKING_BUTTON]",
+    "tags": ["modular","visa","sop","separate"],
+    "intent": "modular_services"
+  },
+  {
+    "id": "faq199",
+    "question": "How do I contact your team for updates on my application?",
+    "answer": "You can contact us via the consultation link or our support channels; we also provide regular updates through email/WhatsApp. Would you like contact details or to book a follow-up? [SHOW_BOOKING_BUTTON]",
+    "tags": ["contact","updates","application"],
+    "intent": "contact_updates"
+  },
+  {
+    "id": "faq200",
+    "question": "Do you stay in touch with students after they reach abroad?",
+    "answer": "Yes — we offer post-arrival support including accommodation, orientation, and ongoing assistance. We keep in touch to help you settle in. [SHOW_BOOKING_BUTTON]",
+    "tags": ["post-arrival","support","follow-up"],
+    "intent": "post_arrival_support"
+  },
+  {
+    "id": "faq201",
+    "question": "Do you provide support if I face academic issues overseas?",
+    "answer": "Yes — we provide guidance and can connect you with university support services and local resources to help with academic challenges. Reach out and we’ll assist. [SHOW_BOOKING_BUTTON]",
+    "tags": ["academic issues","support","overseas"],
+    "intent": "academic_support"
+  },
+  {
+    "id": "faq202",
+    "question": "How can I contact your team if I need help extending my visa?",
+    "answer": "Contact us via the consultation link or support channels and we’ll guide the extension process and documentation. Would you like to book a session to discuss visa extension? [SHOW_BOOKING_BUTTON]",
+    "tags": ["visa extension","contact","help"],
+    "intent": "visa_extension_contact"
+  },
+  {
+    "id": "faq203",
+    "question": "Do you have representatives or partners in destination countries?",
+    "answer": "We have partner networks and representatives in several countries to assist students locally. I can share partner details for your destination. [SHOW_BOOKING_BUTTON]",
+    "tags": ["representatives","partners","countries"],
+    "intent": "partners"
+  },
+  {
+    "id": "faq204",
+    "question": "Can you help me apply for a PR (Permanent Residency) later?",
+    "answer": "Yes — we advise on PR pathways and timelines after study and can guide documentation and applications for eligible routes. Let’s discuss your long-term goals. [SHOW_BOOKING_BUTTON]",
+    "tags": ["pr","permanent residency","apply later"],
+    "intent": "pr_assistance"
+  },
+  {
+    "id": "faq205",
+    "question": "Do you provide guidance for switching universities abroad?",
+    "answer": "We can advise on credit transfer, application to new institutions, and visa implications of switching universities. Share your case and I’ll guide next steps. [SHOW_BOOKING_BUTTON]",
+    "tags": ["switch universities","transfer","guidance"],
+    "intent": "switch_university"
+  },
+  {
+    "id": "faq206",
+    "question": "Do you provide guidance for internships abroad?",
+    "answer": "Yes — we help find internship opportunities, prepare applications, and advise on securing placements during study. Tell me your field and I’ll start searching options. [SHOW_BOOKING_BUTTON]",
+    "tags": ["internships","abroad","guidance"],
+    "intent": "internship_guidance"
+  },
+  {
+    "id": "faq207",
+    "question": "Do you provide guidance for part-time work while studying abroad?",
+    "answer": "Yes — we can advise on finding part-time work opportunities, understanding visa regulations, and balancing work with studies. Let me know your preferences and I’ll assist. [SHOW_BOOKING_BUTTON]",
+    "tags": ["part-time work","studying abroad","guidance"],
+    "intent": "part_time_work_guidance"
+  },
+  {
+  "id": "faq_how_can_you_help",
+  "question": "How can you help me?",
+  "answer": "DYNAMIC_RESPONSE_HOW_CAN_HELP",
+  "tags": ["help","services","guidance"],
+  "intent": "introduction_info"
+}
+
+]

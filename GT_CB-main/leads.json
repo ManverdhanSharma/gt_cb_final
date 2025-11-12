@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1762200756231,
+    "createdAt": "2025-11-03T20:12:36.231Z",
+    "name": "MAdwf",
+    "email": "manverdhan.sharma2023@vitstudent.ac.in",
+    "phone": "8005843013",
+    "country": "",
+    "course": "",
+    "intake": "",
+    "notes": ""
+  },
+  {
+    "id": 1762270242187,
+    "createdAt": "2025-11-04T15:30:42.187Z",
+    "name": "Manav",
+    "email": "ms5799689@gmail.com",
+    "phone": "9462571523",
+    "country": "usa",
+    "course": "ms",
+    "intake": "",
+    "notes": ""
+  }
+]

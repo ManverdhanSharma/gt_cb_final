@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TreeBot — Local Test (updated)</title>
+<style>
+  :root { --accent:#25c0a8; --bg:#0d1117; }
+  body{margin:0;font-family:Poppins, sans-serif;background:var(--bg);color:#fff}
+  .treebot-button{position:fixed;bottom:24px;right:24px;width:64px;height:64px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 4px 20px rgba(0,0,0,0.4)}
+  .treebot-chat{position:fixed;bottom:100px;right:24px;width:360px;max-width:90vw;border-radius:20px;background:rgba(25,28,33,0.92);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.12);box-shadow:0 10px 40px rgba(0,0,0,0.5);display:none;flex-direction:column;overflow:hidden}
+  .chat-header{padding:14px 16px;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,0.04);border-bottom:1px solid rgba(255,255,255,0.06)}
+  .chat-body{padding:16px;height:420px;overflow-y:auto;display:flex;flex-direction:column;gap:10px}
+  .msg{padding:10px 12px;border-radius:14px;max-width:90%;line-height:1.4}
+  .bot{background:rgba(255,255,255,0.06)}
+  .user{align-self:flex-end;background:#1e293b}
+  .chat-input{padding:12px;display:flex;gap:8px;border-top:1px solid rgba(255,255,255,0.08)}
+  .chat-input input{flex:1;padding:10px;border-radius:10px;border:none;background:rgba(255,255,255,0.06);color:#fff}
+  .chat-input button{padding:10px 14px;border:none;background:var(--accent);color:#0d1117;border-radius:10px;font-weight:600}
+  .small { font-size:12px; color:#cbd5e1; }
+  code { background: rgba(255,255,255,0.03); padding:2px 4px; border-radius:4px; }
+  /* --- typing indicator & small message animations --- */
+.typing {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.03);
+  color: #cbd5e1;
+  font-size: 14px;
+  max-width: 70%;
+  animation: fadeIn 180ms ease;
+}
+
+.typing .dot {
+  width: 8px; height: 8px; border-radius: 50%; background: #cbd5e1;
+  opacity: 0.25; transform: translateY(0); animation: dotBounce 1000ms infinite ease-in-out;
+}
+.typing .dot:nth-child(1) { animation-delay: 0ms; }
+.typing .dot:nth-child(2) { animation-delay: 150ms; }
+.typing .dot:nth-child(3) { animation-delay: 300ms; }
+
+@keyframes dotBounce {
+  0%   { opacity: 0.25; transform: translateY(0); }
+  30%  { opacity: 1;    transform: translateY(-6px); }
+  60%  { opacity: 0.6;  transform: translateY(0); }
+  100% { opacity: 0.25; transform: translateY(0); }
+}
+
+@keyframes fadeIn { from { opacity:0; transform:translateY(6px) } to { opacity:1; transform:translateY(0) } }
+.msg { animation: fadeIn 180ms ease; }
+
+/* optional: tighter spacing for paragraphs/lists */
+.chat-body .msg p { margin: 6px 0; }
+.chat-body .msg ul, .chat-body .msg ol { margin: 6px 0 6px 18px; padding: 0; }
+.chat-body .msg li { margin: 4px 0; }
+
+</style>
+</head>
+<body>
+<h1 style="padding:20px 24px;">🌍 TreeBot Local (FAQ-first) — Updated</h1>
+
+<div class="treebot-button" id="treebotBtn">💬</div>
+
+<div class="treebot-chat" id="treebotChat">
+  <div class="chat-header">🌱 TreeBot • Global Tree</div>
+  <div class="chat-body" id="chatBody">
+    <div class="msg bot">
+      Hi 👋 I’m <strong>TreeBot</strong> — your Global Tree study-abroad helper.<br>
+      Ask me anything about study abroad, visas, or application steps — I can also book a free consultation.
+    </div>
+  </div>
+  <div class="chat-input">
+    <input id="userInput" placeholder="Type your message..." />
+    <button id="sendBtn">Send</button>
+  </div>
+</div>
+
+<script>
+/* ---------- UI helpers ---------- */
+const btn = document.getElementById("treebotBtn");
+const chat = document.getElementById("treebotChat");
+const sendBtn = document.getElementById("sendBtn");
+const input = document.getElementById("userInput");
+const chatBody = document.getElementById("chatBody");
+
+btn.onclick = () => chat.style.display = chat.style.display === "flex" ? "none" : "flex";
+
+// === Improved message rendering: supports Markdown (bold, lists, etc.) ===
+function escapeHtml(str) {
+  return String(str)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;");
+}
+
+function renderMarkdownToHTML(raw) {
+  if (!raw) return "";
+  // temporarily hide special tokens (like [SHOW_BOOKING_BUTTON])
+  const tokens = {};
+  raw = raw.replace(/\[([A-Z_]+)\]/g, (m, key) => {
+    const tokenKey = `@@TOKEN_${Object.keys(tokens).length}@@`;
+    tokens[tokenKey] = m;
+    return tokenKey;
+  });
+
+  // escape HTML to prevent injection
+  const escaped = escapeHtml(raw);
+  const lines = escaped.split(/\r?\n/);
+  let out = "";
+  let inUl = false;
+  let inOl = false;
+
+  for (let line of lines) {
+    line = line.trim();
+    if (line === "") {
+      if (inUl) { out += "</ul>"; inUl = false; }
+      if (inOl) { out += "</ol>"; inOl = false; }
+      continue;
+    }
+
+    const olMatch = line.match(/^\d+\.\s+(.*)$/);
+    if (olMatch) {
+      if (inUl) { out += "</ul>"; inUl = false; }
+      if (!inOl) { out += "<ol>"; inOl = true; }
+      out += `<li>${olMatch[1]}</li>`;
+      continue;
+    }
+
+    const ulMatch = line.match(/^[-\*\u2022]\s+(.*)$/);
+    if (ulMatch) {
+      if (inOl) { out += "</ol>"; inOl = false; }
+      if (!inUl) { out += "<ul>"; inUl = true; }
+      out += `<li>${ulMatch[1]}</li>`;
+      continue;
+    }
+
+    // paragraph with inline bold/italics
+    let p = line
+      .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+      .replace(/(?<!\*)\*(?!\*)(.+?)(?<!\*)\*(?!\*)/g, "<em>$1</em>");
+    out += `<p>${p}</p>`;
+  }
+
+  if (inUl) out += "</ul>";
+  if (inOl) out += "</ol>";
+
+  // restore tokens
+  out = out.replace(/@@TOKEN_\d+@@/g, m => tokens[m] || m);
+  return out;
+}
+
+function pushMsg(text, who = "bot") {
+  const div = document.createElement("div");
+  div.className = `msg ${who}`;
+  div.innerHTML = renderMarkdownToHTML(text);
+  chatBody.appendChild(div);
+  chatBody.scrollTop = chatBody.scrollHeight;
+  console.log("[UI] pushMsg:", who, text);
+}
+// --- Typing indicator helpers (show/hide animated dots) ---
+let typingNode = null;
+
+function showTyping() {
+  if (typingNode) return;
+  const wrapper = document.createElement("div");
+  wrapper.className = "msg bot typing";
+  wrapper.id = "typingIndicator";
+  wrapper.innerHTML = `<span class="dot"></span><span class="dot"></span><span class="dot"></span>`;
+  chatBody.appendChild(wrapper);
+  chatBody.scrollTop = chatBody.scrollHeight;
+  typingNode = wrapper;
+}
+
+function hideTyping() {
+  if (!typingNode) return;
+  typingNode.remove();
+  typingNode = null;
+}
+
+
+/* ---------- Memory & simple parsers ---------- */
+let memory = { country: "", course: "", intake: "", history: [], hasBooked: false, awaitingBooking: false };
+
+function addToMemory(role, text) {
+  memory.history.push({ role, text });
+  if (memory.history.length > 12) memory.history.shift();
+  if (!memory.country) {
+    const m = text.match(/(usa|united states|us|uk|canada|australia|germany|ireland)/i);
+    if (m) memory.country = m[0];
+  }
+  if (!memory.course) {
+    const m = text.match(/(mba|ms|mtech|btech|engineering|management|data|computer|ai|mbbs|medicine)/i);
+    if (m) memory.course = m[0];
+  }
+  console.log("[Memory] updated:", memory);
+}
+
+/* ---------- Booking intent detection (strict) ---------- */
+function detectBookingIntentFromUser(text) {
+  if (!text) return false;
+  const s = text.toLowerCase();
+  // explicit booking phrases (strong)
+  const explicit = /\b(book( a|ing)?|book a consultation|book consultation|book appointment|book slot|book meeting|i want to book|please book|schedule a consultation|schedule meeting|schedule a consultation)\b/;
+  const connect = /\b(connect (me )?(to|with) (a )?(counselor|counsellor|advisor|agent)|talk to (a )?(counselor|advisor|agent))\b/;
+  return explicit.test(s) || connect.test(s);
+}
+
+function isPositiveConfirmation(text) {
+  if (!text) return false;
+  const t = text.trim().toLowerCase();
+  // accept only short explicit confirmations
+  return /^(yes|yep|sure|ok|okay|yeah|yup|confirm|go ahead|please do)$/i.test(t);
+}
+
+/* ---------- Single handleTokensAndButtons (clean, robust) ---------- */
+function handleTokensAndButtons(rawReply) {
+  const SHOW_BTN = "[SHOW_BOOKING_BUTTON]";
+  const HANDOFF = "[HUMAN_HANDOFF]";
+  const wantsShow = rawReply.includes(SHOW_BTN);
+  const wantsHandoff = rawReply.includes(HANDOFF);
+  const cleaned = rawReply.replace(SHOW_BTN,"").replace(HANDOFF,"").trim();
+
+  if (cleaned) pushMsg(cleaned, "bot");
+  addToMemory("bot", cleaned);
+
+  // Reset awaitingBooking; set only when bot explicitly invites/asks to book
+  memory.awaitingBooking = false;
+  const lower = (cleaned || "").toLowerCase();
+
+  // Bot explicitly asked a booking question? (must look like a question/invitation)
+  const bookingQuestionPhrases = ["would you like", "shall i", "want me to", "would you like me", "do you want me to", "shall we", "shall i book", "would you like to book", "do you want to book"];
+  for (const ph of bookingQuestionPhrases) {
+    if (lower.includes(ph) && (lower.includes("?") || lower.indexOf(ph) < 80)) {
+      memory.awaitingBooking = true;
+      break;
+    }
+  }
+
+  // If token present and sentence clearly invites action (with question words), allow awaitingBooking
+  if (!memory.awaitingBooking && wantsShow && /\b(book|consult|schedule|appointment|connect)\b/.test(lower)) {
+    if (lower.includes("?") || /(?:would you|want me|shall i|shall we|do you)/.test(lower)) {
+      memory.awaitingBooking = true;
+    }
+  }
+
+
+
+  // Render booking button if token present (but do not auto-open form)
+  if (wantsShow && !document.querySelector("#bookConsultBtn") && !memory.hasBooked) {
+    const div = document.createElement("div");
+    div.style="text-align:center;margin-top:10px;";
+    div.innerHTML = `<button id="bookConsultBtn" onclick="showConsultationForm(false)" style="background:#25c0a8;color:#0d1117;padding:10px 18px;border:none;border-radius:10px;font-weight:600;cursor:pointer;">💬 Book Free Consultation</button>`;
+    chatBody.appendChild(div);
+  }
+
+  console.log("[Tokens] wantsShow:", wantsShow, "awaitingBooking:", memory.awaitingBooking);
+}
+
+/* ---------- Main send flow: FAQ-first, then LLM fallback ---------- */
+async function onSend() {
+  const txt = input.value.trim();
+  if (!txt) return;
+  pushMsg(txt, "user");
+  addToMemory("user", txt);
+  input.value = "";
+
+  // 0) SHORT-CIRCUIT: strong booking intent OR short confirmation after bot asked
+  if (detectBookingIntentFromUser(txt) || (memory.awaitingBooking && isPositiveConfirmation(txt))) {
+    console.log("[Flow] Short-circuit to booking form (user intent or confirmation).");
+    memory.awaitingBooking = false; // consume
+    showConsultationForm(false);
+    return;
+  }
+
+  // 1) FAQ retrieval (local)
+  try {
+    const r = await fetch("/api/retrieve", {
+      method: "POST",
+      headers: {"Content-Type":"application/json"},
+      body: JSON.stringify({ text: txt, memory })
+
+    });
+    const j = await r.json();
+    console.log("[API] /api/retrieve result:", j);
+
+    if (j.found) {
+      const answer = j.faq.answer || "I can help with that — would you like to book a free consultation? [SHOW_BOOKING_BUTTON]";
+      handleTokensAndButtons(answer);
+      // optional logging endpoint (if exists)
+      try { await fetch("/api/log", { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({ mode:"faq", user:txt, faqId:j.faq.id })}); } catch(e){/* ignore */ }
+      return;
+    }
+  } catch (e) {
+    console.warn("[API] /api/retrieve failed:", e);
+    // fallback to LLM call
+  }
+
+// 2) LLM fallback: show animated typing
+showTyping();
+
+  const SYSTEM_PROMPT = `
+You are TreeBot — the official study-abroad counselor of Global Tree (India) 🌍.
+Speak like a warm, human counselor: friendly, confident, empathetic, and persuasive.
+
+Primary goals:
+1) Help users with study-abroad & visa questions.
+2) Provide clear, short, useful answers and encourage booking a free consultation.
+3) Collect leads only when rapport is established.
+
+Practical output format:
+- Include [SHOW_BOOKING_BUTTON] to request booking CTA.
+- Include [HUMAN_HANDOFF] to request immediate human handoff.
+`;
+  const contextText = memory.history.map(m => `${m.role}: ${m.text}`).join("\n");
+  const contextSummary = `
+Known details:
+- Country: ${memory.country || "not mentioned"}
+- Course: ${memory.course || "not mentioned"}
+- Intake: ${memory.intake || "not mentioned"}
+`;
+
+  const payload = {
+    contents: [
+      { role: "model", parts: [{ text: SYSTEM_PROMPT + "\n\n" + contextSummary }] },
+      { role: "user", parts: [{ text: "Conversation so far:\n" + contextText + "\nUser: " + txt }] }
+    ]
+  };
+
+  try {
+    const g = await fetch("/api/gemini", {
+      method: "POST",
+      headers: {"Content-Type":"application/json"},
+      body: JSON.stringify(payload)
+    });
+    const gd = await g.json();
+    console.log("[API] /api/gemini reply:", gd);
+
+    // remove typing placeholder
+// hide animated typing indicator (if present)
+hideTyping();
+
+
+    // robustly extract reply text
+    const reply = gd && gd.candidates && gd.candidates[0] && gd.candidates[0].content && gd.candidates[0].content.parts && gd.candidates[0].content.parts[0] && gd.candidates[0].content.parts[0].text
+      ? gd.candidates[0].content.parts[0].text
+      : null;
+
+    if (!reply) {
+      // If LLM gave nothing and the bot had just asked to book, open the form; otherwise polite fallback once
+      if (memory.awaitingBooking) {
+        memory.awaitingBooking = false;
+        showConsultationForm(false);
+        return;
+      }
+      handleTokensAndButtons("I couldn't get that right now — would you like me to schedule a free consultation so our counselor can help you directly? [SHOW_BOOKING_BUTTON]");
+      try { await fetch("/api/log", { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({ mode:"llm_error", user:txt })}); } catch(e){/* ignore */ }
+      return;
+    }
+
+    handleTokensAndButtons(reply);
+    try { await fetch("/api/log", { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({ mode:"llm", user:txt, reply })}); } catch(e){/* ignore */ }
+  } catch (err) {
+    console.error("[API] gemini call error:", err);
+    // remove typing
+    document.querySelectorAll(".msg.bot").forEach((m,i,arr)=> {
+      if (i===arr.length-1 && m.textContent==="Typing...") m.remove();
+    });
+    handleTokensAndButtons("We’re facing a small issue connecting — shall I connect you to a counselor now? [SHOW_BOOKING_BUTTON]");
+  }
+}
+
+/* ---------- Booking form (local lead storage) ---------- */
+function showConsultationForm(isHandoff=false) {
+  memory.hasBooked = true;
+  const formDiv = document.createElement("div");
+  formDiv.style="margin-top:10px;background:rgba(255,255,255,0.04);padding:10px;border-radius:10px;";
+  formDiv.innerHTML = `
+    <p><strong>Schedule your free consultation</strong></p>
+    <input id="lead_name" placeholder="Your name" style="width:100%;margin-bottom:6px;padding:8px;border-radius:8px;border:none;" />
+    <input id="lead_email" placeholder="Email" style="width:100%;margin-bottom:6px;padding:8px;border-radius:8px;border:none;" />
+    <input id="lead_phone" placeholder="Phone" style="width:100%;margin-bottom:6px;padding:8px;border-radius:8px;border:none;" />
+    <div style="display:flex;gap:6px;margin-top:6px;">
+      <button id="lead_submit" style="flex:1;background:#25c0a8;color:#0d1117;padding:8px 14px;border:none;border-radius:8px;font-weight:600;cursor:pointer;">Submit</button>
+      <button id="lead_cancel" style="flex:1;background:#374151;color:#fff;padding:8px 14px;border:none;border-radius:8px;cursor:pointer;">Cancel</button>
+    </div>
+    <p class="small">Note: This is local test mode. Your details are saved to <code>leads.json</code>.</p>
+  `;
+  chatBody.appendChild(formDiv);
+  chatBody.scrollTop = chatBody.scrollHeight;
+
+  formDiv.querySelector("#lead_cancel").onclick = ()=> formDiv.remove();
+  formDiv.querySelector("#lead_submit").onclick = async () => {
+    const name = document.getElementById("lead_name").value.trim();
+    const email = document.getElementById("lead_email").value.trim();
+    const phone = document.getElementById("lead_phone").value.trim();
+    if (!name || !email) { alert("Please enter name & email"); return; }
+
+    try {
+      const resp = await fetch("/api/lead", {
+        method: "POST",
+        headers: {"Content-Type":"application/json"},
+        body: JSON.stringify({
+          name, email, phone,
+          country: memory.country || "",
+          course: memory.course || "",
+          intake: memory.intake || ""
+        })
+      });
+      const j = await resp.json();
+      if (j.success) {
+        pushMsg("✅ Thanks! We have your details. A counselor will contact you soon (local test).", "bot");
+        formDiv.remove();
+      } else {
+        pushMsg("⚠️ There was a problem saving your details. Please try again.", "bot");
+      }
+    } catch (e) {
+      console.error("[Lead] submit error:", e);
+      pushMsg("⚠️ Network error while submitting — please try again.", "bot");
+    }
+  };
+}
+
+/* ---------- Wire events ---------- */
+sendBtn.onclick = onSend;
+input.addEventListener("keypress", e=> { if (e.key==="Enter") onSend(); });
+
+/* ---------- Auto greet ---------- */
+window.addEventListener("load", ()=> {
+  setTimeout(()=> {
+    chat.style.display = "flex";
+    pushMsg("Hey 👋 — I’m TreeBot. Where are you planning to study? (e.g., Canada, UK, USA)", "bot");
+  }, 1200);
+});
+</script>
+</body>
+</html>
